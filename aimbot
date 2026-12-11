@@ -101,7 +101,7 @@ local getTarget = function(origin: Vector3)
                 if class == "lancer" then
                     tPart = (pl == 5) and head or root;
                 elseif class == "vanguard" then
-                    tPart = (pl >= 4) and head or root;
+                    tPart = (pl >= 6) and head or root;
                 else
                     tPart = (pl >= 4) and head or root;
                 end;
