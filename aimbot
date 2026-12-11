@@ -59,11 +59,6 @@ local isVisible = function(part: BasePart, origin: Vector3): (boolean, Instance?
     if not result then return true, nil, false; end;
 
     if result.Instance:IsDescendantOf(part.Parent) then
-        if (result.Instance.Parent.Name == "vanguardshield1" and result.Instance.Parent:FindFirstChild("hitbox")) or (result.Instance.Parent.Parent.Name == "vanguardshield1" and result.Instance.Parent.Parent:FindFirstChild("hitbox")) then
-            local ins = result.Instance.Parent.Name == "vanguardshield1" and result.Instance.Parent or result.Instance.Parent.Parent;
-            local sh = ins:FindFirstChild("special") and ins.special:FindFirstChild("topshield");
-            if sh and sh:FindFirstChild("health") and sh.health.Value > 0 then
-                local dp = sh:FindFirstChild("damagepart");
                 return true, dp, false;
             else
                 return true, part.Parent:FindFirstChild("HeadHitbox"), true;
